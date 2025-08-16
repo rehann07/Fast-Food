@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "577013165940",
+    "project_id": "foodapp-83783",
+    "storage_bucket": "foodapp-83783.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:577013165940:android:09039cb2d8b84dedbb0621",
+        "android_client_info": {
+          "package_name": "com.example.fastfood"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "577013165940-3uukoqe0upo5o2n1a083pugtkf4kqq6v.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDUPKn4aN189aw2kOuVxUK296uIhJKolZI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "577013165940-3uukoqe0upo5o2n1a083pugtkf4kqq6v.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
