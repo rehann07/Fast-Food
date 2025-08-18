@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="default_web_client_id" translatable="false">577013165940-3uukoqe0upo5o2n1a083pugtkf4kqq6v.apps.googleusercontent.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">577013165940</string>
+    <string name="google_api_key" translatable="false">AIzaSyDUPKn4aN189aw2kOuVxUK296uIhJKolZI</string>
+    <string name="google_app_id" translatable="false">1:577013165940:android:09039cb2d8b84dedbb0621</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDUPKn4aN189aw2kOuVxUK296uIhJKolZI</string>
+    <string name="google_storage_bucket" translatable="false">foodapp-83783.firebasestorage.app</string>
+    <string name="project_id" translatable="false">foodapp-83783</string>
+</resources>

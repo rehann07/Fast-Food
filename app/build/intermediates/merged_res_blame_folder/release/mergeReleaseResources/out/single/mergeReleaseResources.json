@@ -1,0 +1,270 @@
+[
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_ic_deliver.xml.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/ic_deliver.xml"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_img_hakkanoodles.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/img_hakkanoodles.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.fastfood.app-main-76:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_splash_logo.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/splash_logo.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_img_fruitbowl.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/img_fruitbowl.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_ic_resto.xml.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/ic_resto.xml"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_img_sushiplatter.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/img_sushiplatter.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_img_paneertikka.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/img_paneertikka.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_img_spicyburger.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/img_spicyburger.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_img_crazytacos.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/img_crazytacos.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_img_fafelbowl.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/img_fafelbowl.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_ic_star.xml.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/ic_star.xml"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_img_berrysmoothie.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/img_berrysmoothie.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.fastfood.app-main-76:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_img_desserts.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/img_desserts.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/mipmap-xxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_banner.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/banner.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_see_all.xml.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/see_all.xml"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_ic_profile.xml.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/ic_profile.xml"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_image2.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/image2.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_img_loadedfries.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/img_loadedfries.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.fastfood.app-main-76:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/xml_backup_rules.xml.flat",
+        "source": "com.example.fastfood.app-main-76:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_ic_logout.png.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/ic_logout.png"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_image1.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/image1.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_img_cheesypizza.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/img_cheesypizza.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_ic_payment.png.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/ic_payment.png"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_img_seafood.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/img_seafood.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_img_grilledsandwitch.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/img_grilledsandwitch.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_ic_settings.png.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/ic_settings.png"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/mipmap-mdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/mipmap-xhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_img_vegroll.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/img_vegroll.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_img_pasta.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/img_pasta.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/mipmap-hdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_img_bbqwings.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/img_bbqwings.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_img_chickenbriyani.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/img_chickenbriyani.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_ic_discover.xml.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/ic_discover.xml"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_ic_search.xml.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_splash_logo_imresizer.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/splash_logo_imresizer.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_img_veggiewrap.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/img_veggiewrap.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_icon.xml.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/icon.xml"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_img_brunch.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/img_brunch.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_ic_location.png.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/ic_location.png"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_app_logo.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/app_logo.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_burger_img.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/burger_img.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_img_sweetnoodles.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/img_sweetnoodles.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_img_mashroompasta.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/img_mashroompasta.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_ic_faq.png.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/ic_faq.png"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_ic_time.xml.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/ic_time.xml"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_ic_cart.png.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/ic_cart.png"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_img_crispychicken.webp.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/img_crispychicken.webp"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_ic_fav.xml.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/ic_fav.xml"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_ic_orders.png.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/ic_orders.png"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_ic_email.png.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/ic_email.png"
+    },
+    {
+        "merged": "com.example.fastfood.app-release-75:/drawable_ic_dropdown.xml.flat",
+        "source": "com.example.fastfood.app-main-76:/drawable/ic_dropdown.xml"
+    }
+]
