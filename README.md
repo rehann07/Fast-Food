@@ -5,6 +5,10 @@ A modern Android application for browsing and ordering from your favorite fast-f
 ---
 ## 📸 Screenshots
 
+| Splash Screen | Welcome Screen | Sign In Screen |
+| :---: | :---: | :---: |
+| ![Splash Screen](https://github.com/rehann07/Fast-Food/blob/main/screenshots/splash_screenshot.png?raw=true) | ![Welcome Screen](https://github.com/rehann07/Fast-Food/blob/main/screenshots/welcome_screenshot.png?raw=true) | ![Sign In Screen](https://github.com/rehann07/Fast-Food/blob/main/screenshots/signin_screenshot.png?raw=true) |
+
 | Login Screen | Home Screen | Restaurants |
 | :---: | :---: | :---: |
 | ![Login Screen](https://github.com/rehann07/Fast-Food/blob/main/screenshots/login_screenshot.png?raw=true) | ![Home Screen](https://github.com/rehann07/Fast-Food/blob/main/screenshots/home_screenshot.png?raw=true) | ![Restaurants Screen](https://github.com/rehann07/Fast-Food/blob/main/screenshots/restaurants_screenshot.png?raw=true) |
@@ -74,3 +78,4 @@ To get a local copy up and running, follow these simple steps.
 Rehan - [GitHub Profile](https://github.com/rehann07)
 
 Project Link: [https://github.com/rehann07/Fast-Food](https://github.com/rehann07/Fast-Food)
+
